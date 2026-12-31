@@ -33,3 +33,7 @@ After a real change to a page, update its `lastmod` in `site/sitemap.xml`.
 All pictures are rendered with the game's own engine. The four monument pictures come from the game repository's `docs/`. The six maps are the real islands for those words and sizes.
 
 The font is Saira, under the SIL Open Font License (`site/fonts/Saira-OFL.txt`).
+
+## Before merging this branch
+
+Replace every `[[...]]` in `site/privacy/` and `site/legal/`, have the text checked, and add both pages to `site/sitemap.xml`.
