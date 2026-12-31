@@ -24,7 +24,7 @@ npx serve site
 
 ## When the game changes
 
-The page states facts about the game. Check these after an update: day length (6 minutes), first raid (21:00, about 4 minutes in), crew size (8), players per island (24), recipe costs, no guns, five languages, and the names Friendly Bay and Raider Coast.
+The page states facts about the game. Check these after an update: day length (6 minutes), first raid (21:00, about 4 minutes in), crew size (8), players per island (24), recipe costs, no guns, five languages, login needed online but not for solo, and the names Friendly Bay and Raider Coast.
 
 After a real change to a page, update its `lastmod` in `site/sitemap.xml`.
 
