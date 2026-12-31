@@ -1,0 +1,30 @@
+# Salvage Shore, the public site
+
+The home page at <https://salvageshore.space>. Every play button goes to the game at <https://app.salvageshore.space>, which lives in its own repository.
+
+`site/` is plain HTML and CSS: no build step, no scripts, no cookies, nothing loaded from other sites. Any static host can serve it.
+
+## Look at it locally
+
+```sh
+npx serve site
+```
+
+## Publish on Vercel
+
+1. Import this repository as a new project. `vercel.json` holds the settings.
+2. Under **Settings > Domains**, add `salvageshore.space`, and `www.salvageshore.space` redirecting to it. Vercel shows the DNS records.
+3. Add those records in Cloudflare with the proxy off (grey cloud). Leave the `app` record alone: it belongs to the game's tunnel.
+4. Add the site in Google Search Console and submit `https://salvageshore.space/sitemap.xml`.
+
+## When the game changes
+
+The page states facts about the game. Check these after an update: day length (6 minutes), first raid (21:00, about 4 minutes in), crew size (8), players per island (24), recipe costs, no guns, and the names Friendly Bay and Raider Coast.
+
+After a real change to the page, update `lastmod` in `site/sitemap.xml`.
+
+## Pictures
+
+All pictures are rendered with the game's own engine. The four monument pictures come from the game repository's `docs/`. The six maps are the real islands for those words and sizes.
+
+The font is Saira, under the SIL Open Font License (`site/fonts/Saira-OFL.txt`).
