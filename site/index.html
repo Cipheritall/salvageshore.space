@@ -18,6 +18,7 @@
 <meta property="og:image:alt" content="Friends sail a raft towards a lighthouse at sunset">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/img/icon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/saira.woff" as="font" type="font/woff" crossorigin>
@@ -25,7 +26,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://salvageshore.space/#site","name":"Salvage Shore","url":"https://salvageshore.space/","inLanguage":"en"},
-{"@type":["VideoGame","WebApplication"],"@id":"https://salvageshore.space/#game","name":"Salvage Shore","url":"https://salvageshore.space/","sameAs":"https://app.salvageshore.space/","description":"A free low-poly survival game for browser and phone. Gather, craft, build a base and hold it when raiders land at night, alone or with friends.","image":"https://salvageshore.space/img/share.jpg","screenshot":["https://salvageshore.space/img/build-1440.webp","https://salvageshore.space/img/raid-1440.webp","https://salvageshore.space/img/phone.webp"],"genre":["Survival","Crafting","Base building"],"gamePlatform":["Web browser","Android","iOS"],"applicationCategory":"GameApplication","operatingSystem":"Any with a WebGL 2 browser","playMode":["SinglePlayer","MultiPlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":24},"inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://app.salvageshore.space/"}}
+{"@type":["VideoGame","WebApplication"],"@id":"https://salvageshore.space/#game","name":"Salvage Shore","url":"https://salvageshore.space/","sameAs":"https://app.salvageshore.space/","description":"A free low-poly survival game for browser and phone. Gather, craft, build a base and hold it when raiders land at night, alone or with friends.","image":"https://salvageshore.space/img/share.jpg","screenshot":["https://salvageshore.space/img/build-1440.webp","https://salvageshore.space/img/raid-1440.webp","https://salvageshore.space/img/phone.webp"],"genre":["Survival","Crafting","Base building"],"gamePlatform":["Web browser","Android","iOS"],"applicationCategory":"GameApplication","operatingSystem":"Any with a WebGL 2 browser","playMode":["SinglePlayer","MultiPlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":24},"inLanguage":["en","fr","es","fi","ar"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://app.salvageshore.space/"}},
+{"@type":"VideoObject","name":"Salvage Shore gameplay trailer","description":"One day on the island: gather, build, play football, hold off the raiders and celebrate with fireworks.","thumbnailUrl":"https://salvageshore.space/img/trailer.jpg","contentUrl":"https://salvageshore.space/trailer.mp4","uploadDate":"2026-12-31T13:00:00+01:00","duration":"PT27S"}
 ]}
 </script>
 </head>
@@ -33,13 +35,14 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
-  <a class="logo" href="/">Salvage Shore</a>
+  <a class="logo" href="/"><img src="/img/logo.svg" width="332" height="64" alt="Salvage Shore"></a>
   <nav aria-label="Main">
     <a href="#day">A day</a>
     <a href="#islands">Islands</a>
     <a href="#friends">With friends</a>
     <a href="#phone">Phone</a>
     <a href="#questions">Questions</a>
+    <a href="/news/">What’s new</a>
   </nav>
 </header>
 
@@ -58,6 +61,14 @@
     </div>
     <p class="small">Free. No download, no sign-up.</p>
   </div>
+</section>
+
+<section class="film" aria-labelledby="film-h">
+  <h2 id="film-h">See it in 27 seconds</h2>
+  <video controls playsinline preload="none" width="1280" height="720" poster="/img/trailer.webp">
+    <source src="/trailer.mp4" type="video/mp4">
+    <a href="/trailer.mp4">Watch the trailer</a>
+  </video>
 </section>
 
 <section id="day" class="day" aria-labelledby="day-h">
@@ -202,6 +213,7 @@
     <details open><summary>Is Salvage Shore free?</summary><p>Yes. There is nothing to buy in the game.</p></details>
     <details><summary>Do I need to download anything or make an account?</summary><p>No. Open the game and play. Online, you only choose a name. Your progress is kept in your browser, so clearing its data erases it.</p></details>
     <details><summary>What does it run on?</summary><p>Phones, tablets and computers with a recent browser that supports WebGL 2, such as Chrome, Edge, Firefox or Safari. On a computer you play with keyboard and mouse.</p></details>
+    <details><summary>Which languages does it speak?</summary><p>English, French, Spanish, Finnish and Arabic. The game follows your device, and you can change it on the title screen.</p></details>
     <details><summary>Can I play alone?</summary><p>Yes. Solo has its own island, saved on your device. You pick the size and the word it is built from, and it works offline once the game is installed.</p></details>
     <details><summary>Can I play with friends on different devices?</summary><p>Yes. Someone on a phone and someone on a computer can be in the same crew on the same island.</p></details>
     <details><summary>Do other players raid my base?</summary><p>Only on Raider Coast. On Friendly Bay and in solo, the attackers are the game’s own raiders.</p></details>
@@ -219,7 +231,9 @@
 </main>
 
 <footer>
-  <p>Salvage Shore is an independent game.</p>
+  <img src="/img/logo-light.svg" width="332" height="64" alt="Salvage Shore">
+  <nav aria-label="Footer"><a href="https://app.salvageshore.space/">Play the game</a><a href="/news/">What’s new</a></nav>
+  <p>An independent game.</p>
 </footer>
 </body>
 </html>

@@ -4,6 +4,11 @@ The home page at <https://salvageshore.space>. Every play button goes to the gam
 
 `site/` is plain HTML and CSS: no build step, no scripts, no cookies, nothing loaded from other sites. Any static host can serve it.
 
+- `site/index.html`: the home page
+- `site/news/index.html`: What's new. Copy an `<article>` to add an update, newest first
+- `site/trailer.mp4`: the 27-second trailer, filmed in the game's engine with the game's own music
+- `site/img/logo.svg`, `logo-light.svg` (dark backgrounds), `mark.svg` (no name), `icon.svg` (app icon)
+
 ## Look at it locally
 
 ```sh
@@ -19,9 +24,9 @@ npx serve site
 
 ## When the game changes
 
-The page states facts about the game. Check these after an update: day length (6 minutes), first raid (21:00, about 4 minutes in), crew size (8), players per island (24), recipe costs, no guns, and the names Friendly Bay and Raider Coast.
+The page states facts about the game. Check these after an update: day length (6 minutes), first raid (21:00, about 4 minutes in), crew size (8), players per island (24), recipe costs, no guns, five languages, and the names Friendly Bay and Raider Coast.
 
-After a real change to the page, update `lastmod` in `site/sitemap.xml`.
+After a real change to a page, update its `lastmod` in `site/sitemap.xml`.
 
 ## Pictures
 
