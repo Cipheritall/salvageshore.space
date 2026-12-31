@@ -114,4 +114,4 @@ footer img{width:auto;height:44px}footer nav{display:flex;flex-wrap:wrap;gap:6px
 @media(max-width:520px){.go .btn{padding:0 18px;font-size:1.25rem}.places ul{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.text h2{margin:40px 0 10px}.text p+p{margin-top:12px}.text h1{margin-bottom:24px}
+.text ul+p{margin-top:14px}.text h2{margin:40px 0 10px}.text p+p{margin-top:12px}.text h1{margin-bottom:24px}
