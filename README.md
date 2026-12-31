@@ -34,6 +34,6 @@ All pictures are rendered with the game's own engine. The four monument pictures
 
 The font is Saira, under the SIL Open Font License (`site/fonts/Saira-OFL.txt`).
 
-## Before merging this branch
+## Terms, privacy and legal notice
 
-Replace every `[[...]]` in `site/privacy/` and `site/legal/`, have the text checked, and add both pages to `site/sitemap.xml`.
+`site/terms/`, `site/privacy/` and `site/legal/` must match what the game really does. Update them, and their date, when the game stores something new, adds a service, moves to another host or starts selling anything. `contact@salvageshore.space` must reach a person.
