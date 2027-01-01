@@ -30,10 +30,12 @@ After a real change to a page, update its `lastmod` in `site/sitemap.xml`.
 
 ## Pictures
 
-All pictures are rendered with the game's own engine. The four monument pictures come from the game repository's `docs/`. The six maps are the real islands for those words and sizes.
+All pictures are rendered with the game's own engine. The six maps are the real islands for those words and sizes.
 
 The font is Saira, under the SIL Open Font License (`site/fonts/Saira-OFL.txt`).
 
 ## Terms, privacy and legal notice
 
 `site/terms/`, `site/privacy/` and `site/legal/` must match what the game really does. Update them, and their date, when the game stores something new, adds a service, moves to another host or starts selling anything. `contact@salvageshore.space` must reach a person.
+
+Browsers keep pictures for a week. When you replace one, raise the `?v=` number after the picture names in the pages, so everyone gets the new one.
